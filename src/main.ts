@@ -1,6 +1,12 @@
 import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { App } from './app/app';
+//import './style.css';
+// import './topics/01-basic-types'
 
-bootstrapApplication(App, appConfig)
-  .catch((err) => console.error(err));
+document.querySelector<HTMLDivElement>('#app')!;
+
+const app = document.querySelector<HTMLDivElement>('#app')!;
+
+app.innerHTML = `Hola mundo desde TypeScript!`;
+
+console.log('Hola mundo desde TypeScript!');
+
